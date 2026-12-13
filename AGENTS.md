@@ -1,0 +1,15 @@
+# AGENTS.md
+
+This repository is a static GitHub Pages site with one page.
+
+1. **Purpose.** The page gives the XP each Starfield level needs (levels 1 to 1,000), the formula the game uses, and the level badge for levels 1 to 326. Use it to answer "how much XP does level N need?" or "what does the badge for level N look like?".
+2. **Files.**
+   - `index.html` is the whole page. Its CSS and scripts are inline: one draws the two charts, one lights the menu link of the section in view, one hides the menu, and one runs the "Jump to level" box. It loads nothing from other sites.
+   - `starfield-xp-curve.csv` is the data, one row per level. Columns: `Level`, `XP to the next level`, `Total XP on reaching this level`, `Step from the level before`, `Seen in the game` (a value someone saw in the game, where there is one), `Badge` (`screenshot`, `built`, or empty past 326).
+   - `badges/level-NNN.png` is the badge for level NNN (zero-padded to three digits, 001 to 326).
+   - `layers/` holds the badge layers: 20 `bg-NN.png` backgrounds (hundreds), 10 `stripes-N.png` (tens) and 10 `stars-N.png` (units).
+   - `.nojekyll` makes GitHub Pages serve the files as they are.
+3. **Common tasks.**
+   - Read one level's numbers: `grep "^100," starfield-xp-curve.csv` prints `100,10710,479365,145,,screenshot`.
+   - Compute a level yourself: step(L) = 5 × round(75 ^ (1 + 0.0015 × L) / 5), next(1) = 200, and next(L) = next(L-1) + step(L). The page's "How the game works it out" section has the details.
+4. **Limits.** Nothing here runs a program or changes game files. The page is built by a private builder, so edit the builder rather than these files: open a GitHub issue that names the level or section and says what is wrong. The badge images are Bethesda's art, credited to the Steam guide authors in README.md, and are not under the MIT license.
