@@ -31,7 +31,7 @@ What's new: see the top of the [live page](https://taosecurity.github.io/starfie
 
 ## Files
 
-- `index.html` is the whole page, with its CSS and scripts inline.
+- `index.html` is the whole page, with its CSS and scripts in `assets/`.
 - `starfield-xp-curve.csv` holds levels 1 to 1,000.
 - `badges/` holds one PNG per level, `level-001.png` to `level-326.png`.
 - `layers/` holds the 40 badge layer images (backgrounds, stripes and stars).
