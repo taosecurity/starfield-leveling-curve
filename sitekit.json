@@ -5,7 +5,7 @@
   "kit.js": "assets/kit.fe2c1f35d0.js",
   "leveling.css": "assets/leveling.6476b93b15.css",
   "leveling.js": "assets/leveling.d47a9c2e16.js",
-  "menu-toggle.js": "assets/menu-toggle.6bfcdd509d.js",
+  "menu-toggle.js": "assets/menu-toggle.57c1cf9747.js",
   "spy.js": "assets/spy.4c040438c5.js"
  },
  "csp": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'",
@@ -16,16 +16,16 @@
   "assets/kit.fe2c1f35d0.js",
   "assets/leveling.6476b93b15.css",
   "assets/leveling.d47a9c2e16.js",
-  "assets/menu-toggle.6bfcdd509d.js",
+  "assets/menu-toggle.57c1cf9747.js",
   "assets/spy.4c040438c5.js",
   "index.html"
  ],
- "fingerprint": "sha256:6f885911350470821e4a5e5b44ef0512a6dbe7070934d9499f09d409d2da40c3",
+ "fingerprint": "sha256:0a65f288452416bff933ff029dbea48764676e9b196229c39698a05deff1fac1",
  "kit": "1",
  "pages": {
   "index.html": {
    "date": "2026-12-21",
-   "hash": "daaaf21b7205346d05b8890d3df5783bb1fcdc40e6df77dd82911407bea7bcfb"
+   "hash": "781c3e635af448b8f1c1cc3e290fecbc322b3efac3537b564747805fcedac342"
   }
  },
  "schema": 1
