@@ -9,6 +9,7 @@ This repository is a static GitHub Pages site with one page.
    - `starfield-xp-curve.csv` is the data, one row per level. Columns: `Level`, `XP to the next level`, `Total XP on reaching this level`, `Step from the level before`, `Seen in the game` (a value someone saw in the game, where there is one), `Badge` (`screenshot`, `built`, or empty past 326).
    - `badges/level-NNN.png` is the badge for level NNN (zero-padded to three digits, 001 to 326).
    - `layers/` holds the badge layers: 20 `bg-NN.png` backgrounds (hundreds), 10 `stripes-N.png` (tens) and 10 `stars-N.png` (units).
+   - `preview.png` is the picture that apps show when someone shares a link to the site. The page's `og:image` tag names it.
    - `.nojekyll` makes GitHub Pages serve the files as they are.
 3. **Common tasks.**
    - Read one level's numbers: `grep "^100," starfield-xp-curve.csv` prints `100,10710,479365,145,,screenshot`.
