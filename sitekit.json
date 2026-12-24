@@ -4,28 +4,35 @@
   "kit.css": "assets/kit.bca1a2c808.css",
   "kit.js": "assets/kit.fe2c1f35d0.js",
   "leveling.css": "assets/leveling.6476b93b15.css",
-  "leveling.js": "assets/leveling.d47a9c2e16.js",
+  "leveling.js": "assets/leveling.ed4beb4327.js",
   "menu-toggle.js": "assets/menu-toggle.649989d7c1.js",
   "spy.js": "assets/spy.4c040438c5.js"
  },
  "csp": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'",
+ "facts": {
+  "counts": [
+   "1,000 levels",
+   "326 badges"
+  ],
+  "game": "1.16.244"
+ },
  "files": [
   ".nojekyll",
   "assets/house.1b1444414a.css",
   "assets/kit.bca1a2c808.css",
   "assets/kit.fe2c1f35d0.js",
   "assets/leveling.6476b93b15.css",
-  "assets/leveling.d47a9c2e16.js",
+  "assets/leveling.ed4beb4327.js",
   "assets/menu-toggle.649989d7c1.js",
   "assets/spy.4c040438c5.js",
   "index.html"
  ],
- "fingerprint": "sha256:d19cd720aba141313f4ae1427631d9aa758f97b51b47dbd883f2da527c3a556c",
+ "fingerprint": "sha256:7350c09829f5f23cc0cd220ad44f68f687359c59465ab3106934b5fec6d96204",
  "kit": "1",
  "pages": {
   "index.html": {
-   "date": "2026-12-21",
-   "hash": "07c6c0fc56db376552615bc6f3c857ded0146e9bcd6c701b84c4cc3423f18aef"
+   "date": "2026-12-24",
+   "hash": "84da1b49bafaa822975cc0f946cadad9c8e4b0346cbb7780fdd0af0e35370c36"
   }
  },
  "schema": 1

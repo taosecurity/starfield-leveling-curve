@@ -105,8 +105,16 @@
       drawAll();
     });
   });
-  var t; window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(drawAll, 120); });
+  // redraw when the chart box changes width: a window resize, Hide menu or Show menu (also a menu already hidden
+  // when the page opens, which the menu script applies after these charts are drawn)
+  var t, plot = document.querySelector('.plot'), width;
+  new ResizeObserver(function () {
+    if (plot.clientWidth === width) return;
+    width = plot.clientWidth;
+    clearTimeout(t); t = setTimeout(drawAll, 120);
+  }).observe(plot);
   drawAll();
+  width = plot.clientWidth;
 
   // jump to a level in the table
   var input = document.getElementById('jump-level'), msg = document.getElementById('jump-msg');
