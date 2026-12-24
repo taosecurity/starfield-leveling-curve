@@ -105,16 +105,17 @@
       drawAll();
     });
   });
-  // redraw when the chart box changes width: a window resize, Hide menu or Show menu (also a menu already hidden
+  // redraw when the chart box changes size: a window resize, Hide menu or Show menu (also a menu already hidden
   // when the page opens, which the menu script applies after these charts are drawn)
-  var t, plot = document.querySelector('.plot'), width;
+  var t, plot = document.querySelector('.plot'), size;
+  function boxSize() { return plot.clientWidth + 'x' + plot.clientHeight; }
   new ResizeObserver(function () {
-    if (plot.clientWidth === width) return;
-    width = plot.clientWidth;
+    if (boxSize() === size) return;
+    size = boxSize();
     clearTimeout(t); t = setTimeout(drawAll, 120);
   }).observe(plot);
   drawAll();
-  width = plot.clientWidth;
+  size = boxSize();
 
   // jump to a level in the table
   var input = document.getElementById('jump-level'), msg = document.getElementById('jump-msg');
