@@ -53,4 +53,4 @@ Richard Bejtlich of [Richard Presents Starfield Essentials](https://www.youtube.
 
 This is an unofficial page, not made or endorsed by Bethesda. Starfield is a trademark of ZeniMax Media. The badge art belongs to Bethesda, and the badge screenshots and layer images are credited to the guide authors above. They are not covered by this repository's license.
 
-The page's own code (layout, charts, menu and table) and the computed numbers in the CSV are under the MIT license; see [LICENSE](LICENSE).
+The page's own code (layout, charts, menu and table) and the computed numbers in the CSV are under the MIT license; see [LICENSE](LICENSE). Starfield and its names, text and data belong to their owners.
