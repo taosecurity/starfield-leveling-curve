@@ -25,14 +25,15 @@
   "assets/leveling.6476b93b15.css",
   "assets/menu-toggle.e253f69054.js",
   "assets/spy.fff2a227d4.js",
-  "index.html"
+  "index.html",
+  "preview.png"
  ],
- "fingerprint": "sha256:67c1160593f629ac61f4f5f457d09c5c4dff20eabbc4669505f383e2c7ee28c1",
+ "fingerprint": "sha256:eca54cd56550a3fb81356885e0a86281349ce7eb07957fadbb6e7309a9dece5e",
  "kit": "1",
  "pages": {
   "index.html": {
    "date": "2026-12-24",
-   "hash": "5b5b84a33d1e75605044ea66af36fc693e708c5ba06d635778a81deb086917c6"
+   "hash": "6b5774c4dae287998682306e10184584429c9a9f215dd92e65bcb6aee5b3e551"
   }
  },
  "schema": 1
